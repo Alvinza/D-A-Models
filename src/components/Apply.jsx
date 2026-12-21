@@ -5,7 +5,7 @@ import Slider from "./Slider";
 
 function Apply() {
   return (
-    <div className="mt-36 container">
+    <div className="container mx-auto mt-24 md:mt-32 px-4 overflow-hidden">
       {/* Reusable Title component for consistent page headers */}
       <Title title={"Apply"} />
       {/* Section providing instructions and context for applicants */}
